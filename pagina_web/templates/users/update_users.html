@@ -1,0 +1,16 @@
+{% extends 'users/read_users.html' %}
+
+{% block content %}
+  {{ super() }}
+<h1>actualizacion de usuario</h1>
+<form method="post">
+<label for="id">id del usuario a actualizar</label>
+<input type="number" id="id" name="id"><br>
+<label for="name">ingrese el nuevo nombre</label>
+<input type="text" id="name" name="name"><br>
+<label for="age">ingrese la nueva edad</label>
+<input type="number" id="age" name="age"><br>
+<input type="submit" value="submit">
+</form>
+{% endblock %}
+

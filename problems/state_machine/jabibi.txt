@@ -1,0 +1,4 @@
+pokemon1: Pikachu
+
+pokemon1 ataco con 50 de daño a pokemon2
+pokemon2 ataco con 30 de daño a pokemon1

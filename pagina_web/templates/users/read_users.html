@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <h1>LISTA DE USUARIOS</h1>
+  <div>
+    {% block content %}
+    <ul>
+      {% for user in users %}
+      <li>
+          <p>id {{ user.id }},name:{{ user.name }}, age: {{ user.age}}</p>
+      </li>
+
+      {% endfor %}
+    </ul>
+    {% endblock %}
+  </div>
+</body>
+
+</html>

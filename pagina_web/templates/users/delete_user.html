@@ -1,0 +1,11 @@
+{% extends 'users/read_users.html' %}
+
+{% block content %}
+  {{ super() }}
+<h1>Eliminacion de usuario</h1>
+<form method="delete">
+<label for="id">id del usuario a eliminar:</label>
+<input type="number" id="id" name="id"><br>
+<input type="submit" value="submit">
+</form>
+{% endblock %}
